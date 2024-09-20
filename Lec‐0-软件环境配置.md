@@ -61,7 +61,7 @@
 * 初窥代码：左列工程文件夹目录处，展开 **Application/User/Core** 文件夹，双击打开 **main.c** 文件
 * 编译工程：按下键盘快捷键 **F7**（请确保已启用 Fn 功能键，如按下 Fn）编译程序，在下栏应显示 ***0 Erros(s), 0 Warning(s)***
 * 烧录工程：按下键盘快捷键 **F8**（请确保已启用 Fn 功能键，如按下 Fn）烧录程序，Keil 应无错误警告
-* *注意：在后续编写代码时，应写于每个注释区的 *USER CODE BEGIN* 与 *USER CODE END* 间，否则重新由 CubeMX 生成时将被移除*
+* *注意：在后续编写代码时，应写于每个注释区的 ***USER CODE BEGIN*** 与 ***USER CODE END*** 间，否则重新由 CubeMX 生成时将被移除*
 
 ***
 
