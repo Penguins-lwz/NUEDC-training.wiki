@@ -1,9 +1,11 @@
-# Lec‐1 通用输入输出(General-purpose I/Os, GPIO)
+# Lec‐1 通用输入输出(GPIO)
 
-## 从参考手册开始
+## 基础知识
+
+### 配置篇：CubeMX
 对任意除调试引脚、外部晶振引脚、启动模式选择引脚（**PB8**）外的引脚，均可用作通用输入输出引脚。
 
-### 配置为输出模式 GPIO_Output 时
+#### 配置为输出模式 GPIO_Output 时
 * **GPIO output level**：初始输出电平
     * **Low**: 默认输出低电平
     * **High**：默认输出高电平（未接上拉电阻的开漏输出时，为高阻态）
@@ -21,6 +23,34 @@
     * **Very High**：高速（100 MHz），输出电平需高速跳变时选用，但需警惕带载能力是否充足
 * **User Lable**：自定义引脚名称，需符合 C 语言语法
 
-## 配置 CubeMX
+## 任务一：流水灯 (Lv.1)
+实现板载 LED 灯 RGB 三色交替循环点亮，每个颜色持续 500ms。
+
+### 配置篇：CubeMX
 * 右列 **Pinout view** 处，根据板载 LED 电气连接，单击相应引脚配置为 **GPIO_Output**
-* 中列 **Configuration** 处，配置各引脚 **GPIO output level** 为 **High**, **User Label** 分别为 LED_R、LED_G、LED_B
+* 中列 **Configuration** 处，配置各引脚 **GPIO output level** 为 **High**，并自定义引脚名称（如 LED_R、LED_G、LED_B）
+
+### 代码篇：Keil5
+
+* 修改 gpio.h 文件
+```
+/* USER CODE BEGIN Private defines */
+/* 定义点灯语句 */
+#define LED_R_On		HAL_GPIO_WritePin(LED_R_GPIO_Port, LED_R_Pin, GPIO_PIN_RESET)
+#define LED_G_On		HAL_GPIO_WritePin(LED_G_GPIO_Port, LED_G_Pin, GPIO_PIN_RESET)
+#define LED_B_On		HAL_GPIO_WritePin(LED_B_GPIO_Port, LED_B_Pin, GPIO_PIN_RESET)
+
+/* 定义熄灯语句 */
+#define LED_R_Off		HAL_GPIO_WritePin(LED_R_GPIO_Port, LED_R_Pin, GPIO_PIN_SET)
+#define LED_G_Off		HAL_GPIO_WritePin(LED_G_GPIO_Port, LED_G_Pin, GPIO_PIN_SET)
+#define LED_B_Off		HAL_GPIO_WritePin(LED_B_GPIO_Port, LED_B_Pin, GPIO_PIN_SET)
+
+/* 定义切换语句 */
+#define LED_R_Toggle	HAL_GPIO_TogglePin(LED_R_GPIO_Port, LED_R_Pin)
+#define LED_G_Toggle	HAL_GPIO_TogglePin(LED_G_GPIO_Port, LED_G_Pin)
+#define LED_B_Toggle	HAL_GPIO_TogglePin(LED_B_GPIO_Port, LED_B_Pin)
+
+/* USER CODE END Private defines */
+```
+
+
