@@ -3,7 +3,7 @@
 ## 写在前面
 在开始前，我们认为你已经完成软硬件准备工作，包括：
 * [STM32G474VET6 开发板](https://item.taobao.com/item.htm?id=774519107363)（仅为样板，建议自行制作）及其下载器（如 [DAP-Link](https://item.taobao.com/item.htm?id=675067753017) 或 [ST-Link](https://detail.tmall.com/item.htm?id=558866168716)）的购置
-* [Keil MDK-ARM V5.40](https://www.keil.com/demo/eval/arm.htm) 的安装及其破解（使用 [keygen.exe](https://github.com/Penguins-lwz/NUEDC-training) 获得至 2032 年许可证）
+* [Keil MDK-ARM V5.40](https://www.keil.com/demo/eval/arm.htm) 的安装及其破解（使用 [keygen.exe](https://github.com/Penguins-lwz/NUEDC-training/blob/main/keygen.exe) 获得至 2032 年许可证）
 * [STM32CubeMX V6.12.1](https://www.st.com.cn/content/st_com/zh/stm32cubemx.html)（或更高版本）的安装与登录
 * 上位机 [VOFA+](https://www.vofa.plus) 的安装
 * *注意：如使用 ST-Link 下载器，需额外安装对应驱动*
@@ -59,10 +59,14 @@
 
 ### 测试编译与烧录
 * 初窥代码：左列工程文件夹目录处，展开 **Application/User/Core** 文件夹，双击打开 **main.c** 文件
-* 编译工程：按下键盘快捷键 **F7**（请确保已启用 Fn 功能键，如按下 Fn）编译程序，在下栏应显示 ***0 Erros(s), 0 Warning(s)***
-* 烧录工程：按下键盘快捷键 **F8**（请确保已启用 Fn 功能键，如按下 Fn）烧录程序，Keil 应无错误警告
+* 编译工程：按下键盘快捷键 **F7**（请确保已启用 Fn 功能键）编译程序，在下栏应显示 ***0 Erros(s), 0 Warning(s)***
+* 烧录工程：按下键盘快捷键 **F8**（请确保已启用 Fn 功能键）烧录程序，Keil 应无错误警告
 * *注意：在后续编写代码时，应写于每个注释区的 **/\*USER CODE BEGIN\*/** 与 **/\*USER CODE END\*/** 间，否则重新由 CubeMX 生成时将被移除*
 
 ***
 
 ***Congratulations! You have completed this lecture!***
+
+\>\>\> [Go to Nextpage: Lec‐1 通用输入输出(General‐purpose I/Os, GPIO)](https://github.com/Penguins-lwz/NUEDC-training/wiki#%E6%9C%AC%E7%B3%BB%E5%88%97-wiki-%E7%B4%A2%E5%BC%95)
+
+<<< [Back to Homepage](https://github.com/Penguins-lwz/NUEDC-training/wiki)
