@@ -23,6 +23,17 @@
     * **Very High**：高速（100 MHz），输出电平需高速跳变时选用，但需警惕带载能力是否充足
 * **User Lable**：自定义引脚名称，需符合 C 语言语法
 
+### 代码篇：Keil5
+* In File: *stm32g4xx_hal_gpio.h*
+
+```
+GPIO_PinState HAL_GPIO_ReadPin(GPIO_TypeDef *GPIOx, uint16_t GPIO_Pin);
+void HAL_GPIO_WritePin(GPIO_TypeDef *GPIOx, uint16_t GPIO_Pin, GPIO_PinState PinState);
+void HAL_GPIO_TogglePin(GPIO_TypeDef *GPIOx, uint16_t GPIO_Pin);
+void HAL_GPIO_EXTI_IRQHandler(uint16_t GPIO_Pin);	// 外部中断服务函数，发生中断时自动执行，无需配置
+void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin);		// 外部中断回调函数，清除中断标志位后调用，可配置
+```
+
 ## 任务一：流水灯 (Lv.1)
 实现板载 LED 灯 RGB 三色交替循环点亮，每个颜色持续 500ms。
 
@@ -32,7 +43,7 @@
 
 ### 代码篇：Keil5
 
-* 修改 gpio.h 文件
+* Edit File: *gpio.h*
 ```
 /* USER CODE BEGIN Private defines */
 /* 定义点灯语句 */
