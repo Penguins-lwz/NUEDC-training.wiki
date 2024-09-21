@@ -67,6 +67,6 @@
 
 ***Congratulations! You have completed this lecture!***
 
-\>\>\> [Go to Nextpage: Lec‐1 通用输入输出(General‐purpose I/Os, GPIO)](https://github.com/Penguins-lwz/NUEDC-training/wiki#%E6%9C%AC%E7%B3%BB%E5%88%97-wiki-%E7%B4%A2%E5%BC%95)
+\>\>\> [Go to Nextpage: Lec‐1 通用输入输出(General‐purpose I/Os, GPIO)](https://github.com/Penguins-lwz/NUEDC-training/wiki/Lec%E2%80%901-%E9%80%9A%E7%94%A8%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA(General%E2%80%90purpose-I-Os,-GPIO))
 
 <<< [Back to Homepage](https://github.com/Penguins-lwz/NUEDC-training/wiki)
